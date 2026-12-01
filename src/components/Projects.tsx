@@ -20,14 +20,6 @@ export default function ProjectsComponent() {
       attributes: ["React", "Express", "Node"],
     },
     {
-      title: "Cardio App",
-      description:
-        "When I first started spinning, I didn't have a good way to follow a workout. There's timing and speed changes and difficulty increases to keep track of. I didn't want to pay for an app or classes, so I figured I could *spin* one up easily. Not currently accepting new users, but a portion of it is public. Still a work in progress for the UI.",
-      url: "https://workout-tracker-app-kappa.vercel.app",
-      img: "/images/cardio-workout-screenshot.png",
-      attributes: ["Next.js", "Tailwind", "Postgresql"],
-    },
-    {
       title: "This Portfolio Site",
       description:
         "I'm not a UI designer in my day job, so this has been a fun project to dive back into CSS and spend time moving items pixel by pixel. And dust off my Procreate sketching skills :)",
